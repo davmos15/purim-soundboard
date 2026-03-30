@@ -1,0 +1,22 @@
+{
+  "allowedTools": [
+    "Read",
+    "Edit",
+    "Write",
+    "Bash(git:*)",
+    "Bash(ls:*)",
+    "Bash(find:*)",
+    "Bash(cat:*)",
+    "Bash(mkdir:*)",
+    "Bash(cp:*)",
+    "Bash(mv:*)",
+    "Bash(grep:*)",
+    "Bash(head:*)",
+    "Bash(tail:*)",
+    "Bash(wc:*)",
+    "Bash(npm run:*)",
+    "Bash(npm test:*)",
+    "Bash(node:*)",
+    "Bash(python:*)"
+  ]
+}

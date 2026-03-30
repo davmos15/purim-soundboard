@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc:*)",
+      "Bash(echo:*)",
+      "Bash(mkdir:*)",
+      "Bash(find:*)",
+      "Bash(export:*)",
+      "Bash(\"C:/Users/NadavMoskow/AppData/Local/Android/Sdk/emulator/emulator\":*)",
+      "Bash(\"$ADB\" install:*)",
+      "Bash(\"$ADB\" shell:*)",
+      "Bash(yt-dlp:*)",
+      "Bash(ls:*)",
+      "Bash(which choco:*)",
+      "Bash(pip install:*)",
+      "Bash(choco install:*)",
+      "Bash(# Reload PATH to pick up ffmpeg export PATH=\"\"$PATH:/c/ffmpeg/bin:/c/Users/NadavMoskow/AppData/Local/Microsoft/WinGet/Links\"\" which ffmpeg || find /c/Users/NadavMoskow -maxdepth 5 -name \"\"ffmpeg.exe\"\")",
+      "Bash(\"$FFMPEG_PATH/ffmpeg.exe\":*)",
+      "Bash(\"$FFBIN/ffmpeg.exe\":*)",
+      "Bash(python:*)",
+      "Bash(\"$ADB\":*)",
+      "WebFetch(domain:www.myinstants.com)",
+      "Bash(python3:*)",
+      "WebSearch",
+      "WebFetch(domain:www.chabad.org)",
+      "WebFetch(domain:www.sefaria.org)",
+      "Bash(echo ANDROID_HOME: $ANDROID_HOME:*)",
+      "Bash(./gradlew installDebug:*)",
+      "Bash(\"$SDK/platform-tools/adb\" shell:*)"
+    ]
+  }
+}
